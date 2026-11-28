@@ -11,7 +11,7 @@ const FPS=24;
   const pg=await b.newPage(); pg.on('console',m=>console.log('[page]',m.text())); pg.on('pageerror',e=>console.log('[err]',e.message));
   await pg.addScriptTag({content:R('page.js')});
   const cfg={W,H,common:R('shaders/common.glsl'),dof:R('shaders/dof.glsl'),rays:R('shaders/rays.glsl'),down:R('shaders/down.glsl'),blur:R('shaders/blur.glsl'),post:R('shaders/post.glsl'),
-    scenes:['scene1','scene2','scene3','scene4','scene5'].map(n=>fs.existsSync(path.join(D,'shaders',n+'.glsl'))?(n==='scene2'||n==='scene5'?R('shaders/book.glsl')+'\n':'')+R('shaders/'+n+'.glsl'):'void main(){fragColor=vec4(0.,0.,0.,0.);}'),
+    scenes:['scene1','scene2','scene3','scene4','scene5'].map(n=>fs.existsSync(path.join(D,'shaders',n+'.glsl'))?(n==='scene2'||n==='scene5'?R('shaders/book.glsl')+'\n'+R('shaders/hand.glsl')+'\n':'')+R('shaders/'+n+'.glsl'):'void main(){fragColor=vec4(0.,0.,0.,0.);}'),
     timeline:[{s:0,e:5},{s:5,e:15},{s:15,e:30},{s:30,e:40},{s:40,e:45}],xf:2.0,fadeOut:[42.4,44.85],camera:R('camera.js').replace(/^function cam/,'function'),tiles:8};
   const t0=Date.now();
   console.log(await pg.evaluate(c=>window.setup(c),cfg),'setup',Date.now()-t0,'ms');

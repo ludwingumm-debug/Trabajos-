@@ -28,7 +28,7 @@ Todo es procedural: no hay material grabado ni imágenes de terceros. Cada escen
 
 Los fotogramas se codifican con ffmpeg.
 
-- `fuente/shaders/` — `common.glsl` (utilidades), `scene1.glsl`…`scene5.glsl`, `book.glsl` (la Biblia, compartida), `dof.glsl`, `rays.glsl`, `down.glsl`, `blur.glsl`, `post.glsl`.
+- `fuente/shaders/` — `common.glsl` (utilidades), `scene1.glsl`…`scene5.glsl`, `book.glsl` (la Biblia) y `hand.glsl` (la mano anatómica: falanges, nudillos, uñas y piel), compartidos por las escenas 2 y 5, `dof.glsl`, `rays.glsl`, `down.glsl`, `blur.glsl`, `post.glsl`.
 - `fuente/camera.js` — movimiento de cámara de cada escena.
 - `fuente/page.js` — pipeline WebGL y fundidos entre escenas.
 - `fuente/render.js` — `node render.js stills 0.5 1,6,20` para fotos de prueba; `node render.js video <f0> <f1> salida.mp4` para un tramo.
