@@ -6,6 +6,7 @@ struct HandPose {
   float fy;     // finger base height
   vec3 arm;     // forearm direction (local)
   float armLen;
+  float fwid;   // finger width factor (side to side), 1 = round
 };
 HandPose HP;
 
@@ -55,9 +56,11 @@ float sdHandL(vec3 q){
   for(int i=0;i<4;i++){
     vec4 f=HP.f[i]; float r=fRad(i);
     vec3 M,P,D,T; fingerJ(i,M,P,D,T);
-    float g=sdCapsule2(q,M,P,r,r*0.89);
-    g=smin(g,sdCapsule2(q,P,D,r*0.89,r*0.80),0.0010);
-    g=smin(g,sdCapsule2(q,D,T,r*0.80,r*0.69),0.0008);
+    vec3 sc=vec3(1.,1.,1./HP.fwid); float sf=min(1.,1./HP.fwid);
+    vec3 qs=q*sc;
+    float g=sdCapsule2(qs,M*sc,P*sc,r,r*0.89)*sf;
+    g=smin(g,sdCapsule2(qs,P*sc,D*sc,r*0.89,r*0.80)*sf,0.0010);
+    g=smin(g,sdCapsule2(qs,D*sc,T*sc,r*0.80,r*0.69)*sf,0.0008);
     g=smin(g,length(q-(P+fdors(f.x,f.w)*0.0012))-r*0.86,0.0016);           // PIP knuckle
     g=smin(g,length(q-(D+fdors(f.x+f.y,f.w)*0.0008))-r*0.77,0.0012);       // DIP knuckle
     vec3 td=fdir(f.x+f.y+f.z,f.w), tn=fdors(f.x+f.y+f.z,f.w);

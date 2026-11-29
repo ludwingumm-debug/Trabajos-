@@ -85,7 +85,7 @@ void main(){
   HP.f[2]=mix(vec4(0.27,0.56,0.34,-0.03),vec4(0.38,0.85,0.45,-0.03),lift);
   HP.f[3]=mix(vec4(0.32,0.60,0.36,-0.08),vec4(0.45,0.95,0.50,-0.08),lift);
   HP.th=vec4(0.42,0.22,0.48,0.22);
-  HP.fy=0.; HP.arm=normalize(vec3(-1.,0.06,-0.14)); HP.armLen=0.24;
+  HP.fy=0.; HP.fwid=1.; HP.arm=normalize(vec3(-1.,0.06,-0.14)); HP.armLen=0.24;
   // index fingertip in hand-local space
   vec3 iM,iP,iD,iT; fingerJ(0,iM,iP,iD,iT);
   vec3 tipL=iT+fdir(HP.f[0].x+HP.f[0].y+HP.f[0].z,HP.f[0].w)*0.006+vec3(0.,-0.004,0.);

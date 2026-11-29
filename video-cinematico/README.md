@@ -10,7 +10,7 @@ Cinco escenas conectadas con fundidos lentos de 2 s y el mismo estilo en todo el
 | 5–15 s | Biblia de cuero abierta sobre una mesa; una mano pasa las páginas a la luz de una vela. |
 | 15–30 s | Una persona camina de espaldas por un camino de tierra entre campos al atardecer, con destellos del sol y la hierba movida por el viento. |
 | 30–40 s | Primer plano de una vela blanca encendida en la oscuridad, con bokeh dorado al fondo. |
-| 40–45 s | Manos juntas en oración sobre la Biblia abierta, luz desde arriba y fundido a negro. |
+| 40–45 s | Dos manos entrelazadas en oración, descansando sobre la Biblia abierta y con los antebrazos apoyados, luz desde arriba y fundido a negro. |
 
 ![Línea de tiempo](linea-de-tiempo.png)
 
