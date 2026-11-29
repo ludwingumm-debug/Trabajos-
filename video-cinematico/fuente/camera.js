@@ -39,8 +39,8 @@ function cam(si, t, W, H){
   }
   if(si===4){
     const k=ss(-1.2,6.5,t);
-    const ro=lerp([0.085,0.265,0.345],[0.070,0.232,0.300],k);
-    const ta=[0.0,0.045,-0.012];
-    return {ro,ta,f:1.45,focus:len(sub([0.0,0.06,0.03],ro)),ap:0.85,maxR:24,expo:1.0,dust:0.8};
+    const ro=lerp([0.50,0.18,0.08],[0.44,0.17,0.07],k);
+    const ta=[0.0,0.115,-0.01];
+    return {ro,ta,f:1.45,focus:len(sub([0.03,0.13,0.0],ro)),ap:0.85,maxR:24,expo:1.0,dust:0.9};
   }
 }
