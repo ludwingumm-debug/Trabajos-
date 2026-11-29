@@ -1,11 +1,12 @@
 [
  {
   "id": 1,
-  "t0": 1.0,
-  "t1": 4.3,
+  "t0": 0.7,
+  "t1": 2.9,
   "v": "«He aquí, yo estoy a la puerta y llamo»",
   "c": "Apocalipsis 3:20",
-  "top": 1430
+  "top": 430,
+  "side": 170
  },
  {
   "id": 2,
@@ -13,7 +14,8 @@
   "t1": 13.6,
   "v": "«Lámpara es a mis pies tu palabra»",
   "c": "Salmo 119:105",
-  "top": 205
+  "top": 205,
+  "side": 110
  },
  {
   "id": 3,
@@ -21,7 +23,8 @@
   "t1": 28.6,
   "v": "«Yo soy el camino, la verdad y la vida»",
   "c": "Juan 14:6",
-  "top": 250
+  "top": 250,
+  "side": 110
  },
  {
   "id": 4,
@@ -29,7 +32,8 @@
   "t1": 38.6,
   "v": "«Yo soy la luz del mundo»",
   "c": "Juan 8:12",
-  "top": 290
+  "top": 290,
+  "side": 110
  },
  {
   "id": 5,
@@ -37,6 +41,7 @@
   "t1": 44.2,
   "v": "«Clama a mí, y yo te responderé»",
   "c": "Jeremías 33:3",
-  "top": 1470
+  "top": 1030,
+  "side": 180
  }
 ]

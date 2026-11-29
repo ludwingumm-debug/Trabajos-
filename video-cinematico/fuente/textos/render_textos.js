@@ -19,7 +19,7 @@ html,body{margin:0;background:transparent;width:1080px;height:1920px;}
 .rule{width:70px;height:1.5px;margin:30px auto 20px;background:linear-gradient(90deg,transparent,#D9B572,transparent);}
 .c{margin:0;font-family:CG,serif;font-weight:600;font-size:34px;letter-spacing:.28em;text-transform:uppercase;color:#E6C483;
    text-shadow:0 1px 10px rgba(0,0,0,.6);}
-</style></head><body><div class="wrap" style="top:${v.top}px"><p class="v">${v.v}</p><div class="rule"></div><p class="c">${v.c}</p></div></body></html>`;
+</style></head><body><div class="wrap" style="top:${v.top}px;left:${v.side}px;right:${v.side}px"><p class="v">${v.v}</p><div class="rule"></div><p class="c">${v.c}</p></div></body></html>`;
     await pg.setContent(html);
     await pg.evaluate(() => document.fonts.ready);
     await pg.screenshot({ path: path.join(D, `verso${v.id}.png`), omitBackground: true });
