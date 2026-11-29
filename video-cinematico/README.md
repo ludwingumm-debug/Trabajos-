@@ -12,6 +12,11 @@
 | Vela | «Yo soy la luz del mundo» — Juan 8:12 |
 | Oración | «Clama a mí, y yo te responderé» — Jeremías 33:3 |
 
+Versiones con música (la canción «LOVER» desde el inicio, con volumen normalizado y fundido de salida junto al fundido a negro):
+
+- `fe-y-luz_45s_9x16_versiculos_cancion.mp4` — con versículos y canción.
+- `fe-y-luz_45s_9x16_cancion.mp4` — sin texto, con canción.
+
 Cinco escenas conectadas con fundidos lentos de 2 s y el mismo estilo en todo el video: aspecto de película de 35 mm, gradación dorada cálida, grano de película, profundidad de campo reducida, movimiento lento, iluminación tenue y partículas doradas de polvo flotando. Sin texto, sin marcas de agua y sin rostros visibles.
 
 | Tiempo | Escena |
