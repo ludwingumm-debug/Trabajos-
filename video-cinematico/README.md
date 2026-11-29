@@ -1,6 +1,16 @@
 # Video cinematográfico vertical (45 s, 9:16)
 
-`fe-y-luz_45s_9x16.mp4` — 1080 × 1920, 24 fps, H.264, 45 s, sin audio.
+`fe-y-luz_45s_9x16.mp4` — 1080 × 1920, 24 fps, H.264, 45 s, sin audio y sin texto.
+
+`fe-y-luz_45s_9x16_versiculos.mp4` — el mismo video con un versículo por escena, que aparece y se desvanece suavemente:
+
+| Escena | Versículo |
+|---|---|
+| Puerta | «He aquí, yo estoy a la puerta y llamo» — Apocalipsis 3:20 |
+| Biblia | «Lámpara es a mis pies tu palabra» — Salmo 119:105 |
+| Camino | «Yo soy el camino, la verdad y la vida» — Juan 14:6 |
+| Vela | «Yo soy la luz del mundo» — Juan 8:12 |
+| Oración | «Clama a mí, y yo te responderé» — Jeremías 33:3 |
 
 Cinco escenas conectadas con fundidos lentos de 2 s y el mismo estilo en todo el video: aspecto de película de 35 mm, gradación dorada cálida, grano de película, profundidad de campo reducida, movimiento lento, iluminación tenue y partículas doradas de polvo flotando. Sin texto, sin marcas de agua y sin rostros visibles.
 
@@ -32,6 +42,7 @@ Los fotogramas se codifican con ffmpeg.
 - `fuente/camera.js` — movimiento de cámara de cada escena.
 - `fuente/page.js` — pipeline WebGL y fundidos entre escenas.
 - `fuente/render.js` — `node render.js stills 0.5 1,6,20` para fotos de prueba; `node render.js video <f0> <f1> salida.mp4` para un tramo.
+- `fuente/textos/` — versículos y tiempos (`versos.json`), las imágenes de texto en Cormorant Garamond (`render_textos.js`) y la composición del video con versículos (`conletras.sh`).
 - `fuente/runall.sh` y `fuente/assemble.sh` — render completo en 12 bloques de 90 fotogramas, 4 en paralelo, y unión final.
 
 Requisitos: Node con Playwright y Chromium, y ffmpeg con libx264. En este contenedor el render completo tardó unas 2 horas en CPU.
